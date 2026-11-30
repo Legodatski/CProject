@@ -1,4 +1,4 @@
-# Project Title (C)
+# Group Assignment for BL40A5000 Principles of C-Programming
 
 > **Short description**: One sentence about what this project does and why it exists.  
 > *(Students: Replace this block with your own description.)*
