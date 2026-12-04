@@ -2,12 +2,12 @@
 
 int studentMode()
 {
-    printf("You are now in Student Mode.");
+    printf("You are now in Student Mode.\n");
     return 0;
 }
 int teacherMode()
 {
-    printf("You are now in Teacher Mode.");
+    printf("You are now in Teacher Mode.\n");
     return 0;
 }
 int main()
@@ -38,13 +38,13 @@ int main()
                 teacherMode();
                 break;
             case 0:
-                printf("Exiting program");
+                printf("Exiting program\n");
                 break;
             default:
-            printf("Invalid selection.");
+            printf("Invalid selection.\n");
             break;
         }
     }
-    while (mode != 1);
+    while (mode != 0);
     return 0;
 }
