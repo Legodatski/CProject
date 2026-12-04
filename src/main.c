@@ -1,13 +1,13 @@
-#include <studio.h>
+#include <stdio.h>
 
 int studentMode()
 {
-    printf("You are now in Student Mode.")
+    printf("You are now in Student Mode.");
     return 0;
 }
 int teacherMode()
 {
-    printf("You are now in Teacher Mode.")
+    printf("You are now in Teacher Mode.");
     return 0;
 }
 int main()
@@ -24,7 +24,7 @@ int main()
             printf("Invalid input.\n");
 
             int c;
-            while ((c = getchar()) != '\n' && != EOF);
+            while ((c = getchar()) != '\n' && c != EOF);
             if (c==EOF)
                 return 0;
             mode = -1;
