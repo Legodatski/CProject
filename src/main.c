@@ -1,8 +1,15 @@
 #include <studio.h>
 
-void studentMode();
-void teacherMode();
-
+int studentMode()
+{
+    printf("You are now in Student Mode.")
+    return 0;
+}
+int teacherMode()
+{
+    printf("You are now in Teacher Mode.")
+    return 0;
+}
 int main()
 {
     int mode;
