@@ -31,6 +31,7 @@
 | 0.2.0   | 2026-12-04 | Alexandru Cosma   | Main Menu                                             |
 | 0.3.0   | 2026-12-04 | Levente Vaczi     | Questions                                             |
 | 0.3.1   | 2026-12-05 | Ivo Nedev         | Better Architecture                                   |
+| 0.3.2   | 2026-12-05 | Ivo Nedev         | Implemented Questions                                 |
 
 ## 👤 Author & Course
 
