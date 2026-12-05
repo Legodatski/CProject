@@ -8,19 +8,17 @@
 ## 📁 Project Structure
 
 ```
-.
-├── Makefile              # Build targets: build, run, test, clean, etc.
+.      
 ├── src/                  # C source files and headers
-│   ├── main.c
-│   ├── module.c
-│   └── module.h
-├── bin/                  # Compiled binaries (output of build)
-│   └── app               # Example executable name
-├── data/                 # Input datasets / sample inputs (no secrets)
-│   ├── sample-input.txt
-│   └── README.md         # Describe data sources and formats
-└── doc/                  # Documentation (design notes, Doxygen config)
-    └── design.md
+│   ├── main.c            #Main Menu
+│   ├── student.c         #Student Mode logic - take quiz, stats(to be implemented)
+│   └── student.h
+│   ├── verification.c    #checks if input is digit
+│   └── verification.h
+├── bin/                  # Output
+│   └── main.exe          # Executable
+└── doc/                  # Documentation
+    └── Documentation.docx
 ```
 
 ## 🗂️ Version History
@@ -32,6 +30,8 @@
 | 0.3.0   | 2026-12-04 | Levente Vaczi     | Questions                                             |
 | 0.3.1   | 2026-12-05 | Ivo Nedev         | Better Architecture                                   |
 | 0.3.2   | 2026-12-05 | Ivo Nedev         | Implemented Questions                                 |
+| 0.4.0   | 2026-12-05 | Michal Cwenar     | Added Student class                                   |
+| 0.4.1   | 2026-12-05 | Ivo Nedev         | Added Documentation and Input verification            |
 
 ## 👤 Author & Course
 
