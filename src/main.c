@@ -1,9 +1,12 @@
 #include <stdio.h>
+#include <stdlib.h>
+#include "questions.h"
 
 int studentMode()
 {
     printf("You are now in Student Mode.\n");
-    return 0;
+
+    return questions();
 }
 int teacherMode()
 {

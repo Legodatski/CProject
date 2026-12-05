@@ -1,5 +1,9 @@
+#include "questions.h"
+#include <stdio.h>
+#include <stdlib.h>
+#include <time.h>
 
-int main(){
+int questions(){
     srand(time(NULL));
     int answer=0;
     const char *questions[]={"What color is the sky?" , "What is the flight velocity of an unladen swallow" , "How many teeth does a grown adult have?" , "When did the second industrial revolution start ?" , "Who´s the current English ruler?"};
@@ -36,4 +40,6 @@ int main(){
             printf("Incorrect answer\n");
         }
     }
+
+    return 0;
 }
