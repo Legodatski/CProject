@@ -27,16 +27,16 @@
 
 ## 🗂️ Version History
 
-| Version | Date       | Author            | Changes                                               |
-|--------:|------------|-------------------|-------------------------------------------------------|
-| 0.1.0   | 2026-11-28 | Ivo Nedev         | Initial commit                                        |
-| 0.2.0   | 2026-12-04 | Alexandru Cosma   | Added Main Menu                                       |
-| 0.3.0   | 2026-12-04 | Levente Vaczi     | Added Questions and Quiz                              |
-| 0.3.1   | 2026-12-05 | Ivo Nedev         | Better Architecture                                   |
-| 0.3.2   | 2026-12-05 | Ivo Nedev         | Conencted Questions to Main                           |
-| 0.4.0   | 2026-12-05 | Michal Cwenar     | Added Student class                                   |
-| 0.4.1   | 2026-12-05 | Ivo Nedev         | Added Documentation and Input verification            |
-| 0.5.0   | 2026-12-05 | Vlad Protassor    | Added Teacher Mode                                    |
+| Version | Date       | Author             | Changes                                               |
+|--------:|------------|------------------- |-------------------------------------------------------|
+| 0.1.0   | 2026-11-28 | Ivo Nedev          | Initial commit                                        |
+| 0.2.0   | 2026-12-04 | Alexandru Cosma    | Added Main Menu                                       |
+| 0.3.0   | 2026-12-04 | Levente Vaczi      | Added Questions and Quiz                              |
+| 0.3.1   | 2026-12-05 | Ivo Nedev          | Better Architecture                                   |
+| 0.3.2   | 2026-12-05 | Ivo Nedev          | Conencted Questions to Main                           |
+| 0.4.0   | 2026-12-05 | Michal Cwenar      | Added Student class                                   |
+| 0.4.1   | 2026-12-05 | Ivo Nedev          | Added Documentation and Input verification            |
+| 0.5.0   | 2026-12-05 | Vladislav Protassov| Added Teacher Mode                                    |
 
 ## 👤 Author & Course
 
