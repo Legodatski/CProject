@@ -40,6 +40,6 @@
 
 ## 👤 Author & Course
 
-- **Authors**: Alexandru Cosma, Michal Cwenar, Vlad Protassov, Levente Vaczi
+- **Authors**: Alexandru Cosma, Michal Cwenar, Ivo Nedev, Vlad Protassov, Levente Vaczi
 - **Course**: BL40A5000 Principles of C-Programming 
 - **Institution**: LUT University
