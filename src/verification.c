@@ -3,13 +3,13 @@
 #include <ctype.h>
 #include "verification.h"
 
-int get_int() {
-    char input[100];
+int read_int() {
+    char input[1];
     
     scanf("%s", input);
 
-    if (strlen(input) == 1 && isdigit((unsigned char)input[0])) {
-        return input[0] - '0';
+    if (isdigit(input[0])) {
+        return input[0] - '0'; // Convert char digit to int
     }
 
     printf("Invalid input!\n");

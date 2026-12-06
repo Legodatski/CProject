@@ -16,13 +16,12 @@ int student_main(char *questions[], char *answers[], int correct[], int count){
         printf("0. Back to Main Menu\n");
         printf("Select Option: ");
 
-        mode = get_int();
+        mode = read_int();
 
         switch (mode){
             case 1:
                 printf("Taking Quiz...\n"); 
                 return take_quiz(questions, answers, correct, count);
-                break;
             case 2:
                 printf("Viewing Results...\n");
                 // Results function here
@@ -59,9 +58,9 @@ int take_quiz(char *questions[], char *answers[], int correct[], int count){
         printf("%s\n", questions[i]);
         printf("%s\n", answers[i]);
         printf("Select the correct answer\n");
-        scanf("%d", &answer);
+        answer = read_int();
 
-        if (answer==correct[i]){
+        if (answer == correct[i]){
             printf("Correct answer\n");
             score++;
         } 
