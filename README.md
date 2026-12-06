@@ -36,6 +36,7 @@
 | 0.3.2   | 2026-12-05 | Ivo Nedev         | Implemented Questions                                 |
 | 0.4.0   | 2026-12-05 | Michal Cwenar     | Added Student class                                   |
 | 0.4.1   | 2026-12-05 | Ivo Nedev         | Added Documentation and Input verification            |
+| 0.5.0   | 2026-12-05 | Vlad Protassor    | Added Teacher Mode                                    |
 
 ## 👤 Author & Course
 
