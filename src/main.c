@@ -11,8 +11,7 @@ static int score = 0;
 
 int studentMode()
 {
-    //int count = sizeof(questions) / sizeof(questions[0]);
-    //score = student_main(questions, answers, correct, count);   
+    score = student_main(questions, answers, correct, count);   
     return 0;
 }
 

@@ -48,15 +48,16 @@ int quiz_add(char *question_input, char *answer, int correct_option){
     if (question_input == NULL || answer == NULL || correct_option < 1 || correct_option > 4) {
         return -1;
     }
+
+    questions = realloc(questions, (count + 1) * sizeof(char *));
+    answers = realloc(answers, (count + 1) * sizeof(char *));
+    correct = realloc(correct, (count + 1) * sizeof(int));
+
+    questions[count] = strdup(question_input);
+    answers[count] = strdup(answer);
+    correct[count] = correct_option;
+    
     count++;
-
-    questions = realloc(questions, count * sizeof(char *));
-    answers = realloc(answers, count * sizeof(char *));
-    correct = realloc(correct, count * sizeof(int));
-
-    questions[count - 1] = question_input;
-    answers[count - 1] = answer;
-    correct[count - 1] = correct_option;
 
     return 0;
 }

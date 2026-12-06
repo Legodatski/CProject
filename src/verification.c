@@ -4,9 +4,9 @@
 #include "verification.h"
 
 int read_int() {
-    char input[1];
+    char input[256];
     
-    scanf("%s", input);
+    scanf("%[^\n]%*c", input);
 
     if (isdigit(input[0])) {
         return input[0] - '0'; // Convert char digit to int

@@ -27,7 +27,7 @@ int student_main(char *questions[], char *answers[], int correct[], int count){
                 // Results function here
                 break;
             case 0:
-                printf("Returning to Main Menu...\n");
+                printf("Returning to Main Menu...\n\n");
                 break;
         }
     }while(mode != 0);

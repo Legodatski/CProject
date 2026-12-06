@@ -18,17 +18,20 @@ void add_question(){
    int correct_option;
 
    printf("Write a new question:\n");
-   fgets(question_input, sizeof(question_input), stdin);
+   scanf("%[^\n]%*c", question_input);
    printf("Write the answers as string:\n");
-   fgets(answer, sizeof(answer), stdin);
+   scanf("%[^\n]%*c", answer);
    printf("Select the correct option (1-4):\n");
    correct_option = read_int();
 
    if (correct_option < 1 || correct_option > 4) {
       printf("Invalid correct option. It must be between 1 and 4.\n");
       return;
-    }
-    
+   }
+   
+   printf("Question: %s", question_input);
+   printf("Answer: %s", answer);
+   
    quiz_add(question_input, answer, correct_option);
 }
 
@@ -51,7 +54,7 @@ int teacher_main(){
             viewQuestions();
             break;
          case 0:
-            printf("Exiting teacher mode.\n");
+            printf("Returning to Main Menu...\n\n");
             return 0;
       }
       printf("\n");
